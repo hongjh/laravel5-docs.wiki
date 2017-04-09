@@ -8,5 +8,5 @@
 * [文档](https://laravel.com/docs/5.4)
 
 **模块:**
-* [[Illuminate Container|illuminate-container-容器类使用]]
-* [[Illuminate Database|Illuminate-Database-使用说明]]
+* [[Illuminate Container 容器类使用|illuminate-container-容器类使用]]
+* [[Illuminate Database 使用说明|Illuminate-Database-使用说明]]
