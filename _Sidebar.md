@@ -1,3 +1,2 @@
-## Laravel community wiki
-[[images/laravel_logo.jpg]]
+[[images/laravel_logo.png]]
 * [Website](https://laravel.com/)
