@@ -8,5 +8,5 @@
 * [文档](https://laravel.com/docs/5.4)
 
 **模块:**
-* [npm](https://www.npmjs.com/)
-* [node-modules.com](http://node-modules.com/)
+* [Illuminate Container](https://www.npmjs.com/)
+* [Illuminate Database](http://node-modules.com/)
