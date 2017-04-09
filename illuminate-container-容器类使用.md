@@ -1,0 +1,44 @@
+### Illuminate Container
+laravel 容器类
+### 安装
+```
+composer require "illuminate/container"
+```
+
+### 使用说明
+```PHP
+if ( ! file_exists(__DIR__ . '/vendor/autoload.php'))
+    throw new Exception("Autoload file not found.");
+
+require __DIR__ . '/vendor/autoload.php';
+
+$app = new Container();
+
+// 以下三行 可选
+Container::setInstance($app);
+$app->instance('app', $app);
+$app->instance('Illuminate\Container\Container', $app);
+
+$app->bind('Foo', function() {
+    return new Foo('DDDD');
+});
+
+$foo = $app->make('Foo');
+
+$foo->hi();
+
+class Foo
+{
+    private $name;
+    public function __construct($name)
+    {
+        $this->name = $name;
+    }
+
+    public function hi()
+    {
+        echo $this->name;
+    }
+}
+
+```
