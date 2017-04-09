@@ -1,1 +1,1 @@
-Welcome to the laravel5-doc wiki!
+主要记载了laravel 5 各个独立包的使用，方便在非laravel项目中单独引用
