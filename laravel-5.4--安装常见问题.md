@@ -1,4 +1,4 @@
-###创建应用
+### 创建应用
 1. 下载安装命令
 
     ```
@@ -9,7 +9,7 @@
     laravel new 应用名称   
     ```
     
-###登陆注册    
+### 登陆注册    
 1. 生成登陆代码
     ```
     php artisan make:auth
@@ -47,7 +47,7 @@
     ` https://youdomain.com/login `
     
     
-####生成curd权限类
+#### 生成curd权限类
 ```
 php artisan make:policy PostPolicy --model=Post
 php artisan make:policy PostPolicy
