@@ -1,4 +1,4 @@
-####config/database.php 配置参考
+#### config/database.php 配置参考
 ```
     'redis' => [
         'client' => 'predis',
@@ -16,7 +16,7 @@
     ],
 ```
 
-####源码参考
+#### 源码参考
 
 >Illuminate\Redis\Connectors\PredisConnector 
 决定了 clusters里面配置方法
