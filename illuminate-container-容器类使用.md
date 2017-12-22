@@ -19,6 +19,9 @@ Container::setInstance($app);
 $app->instance('app', $app);
 $app->instance('Illuminate\Container\Container', $app);
 
+// instance 调用 容器将总是返回给定的实例, 跟 singleton 一样
+
+
 $app->bind('Foo', function() {
     return new Foo('DDDD');
 });
