@@ -22,6 +22,7 @@ $app->instance('Illuminate\Container\Container', $app);
 // instance 调用 容器将总是返回给定的实例, 跟 singleton 一样
 
 
+// instance 调用 容器每次都会返回一个新的实例，即：每个 app('Foo') 或 app()->make('Foo') 都要new一个实例
 $app->bind('Foo', function() {
     return new Foo('DDDD');
 });
