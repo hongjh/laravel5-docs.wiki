@@ -33,6 +33,13 @@ $foo = $app->make('Foo');
 
 $foo->hi();
 
+// singleton 单例模式
+$this->app->singleton('redis', function ($app) {
+    $config = $app->make('config')->get('redis');
+    // 这里修改为，默认使用phpredis
+    return new RedisManager(Arr::pull($config, 'client', 'phpredis'), $config);
+});
+
 class Foo
 {
     private $name;
