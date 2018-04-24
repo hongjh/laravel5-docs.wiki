@@ -15,6 +15,7 @@ require __DIR__ . '/vendor/autoload.php';
 $app = new Container();
 
 // 以下三行 可选
+// instance 方法绑定一个已存在的对象实例到容器，随后 调用 容器将总是返回给定的实例
 Container::setInstance($app);
 $app->instance('app', $app);
 $app->instance('Illuminate\Container\Container', $app);
